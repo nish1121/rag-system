@@ -1,0 +1,15 @@
+Artificial Intelligence (AI) is a branch of computer science that aims to create intelligent machines.
+Machine Learning is a subset of AI that enables systems to learn and improve from experience.
+Deep Learning uses neural networks with multiple layers to process complex patterns in data.
+Natural Language Processing (NLP) allows computers to understand and generate human language.
+Computer Vision enables machines to interpret and make decisions based on visual data.
+Retrieval-Augmented Generation (RAG) combines retrieval systems with generative AI models.
+Vector databases store high-dimensional representations of text for efficient similarity search.
+Embeddings are numerical representations of text that capture semantic meaning.
+LangChain is a framework for building applications powered by language models.
+FastAPI is a modern web framework for building APIs with Python.
+OpenAI develops advanced AI models including GPT-4 and other language models.
+FAISS is a library for efficient similarity search and clustering of dense vectors.
+Transformers are neural network architectures that revolutionized NLP tasks.
+Prompt engineering is the art of designing effective inputs for AI models.
+Semantic search finds information based on meaning rather than exact keyword matches.
