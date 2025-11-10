@@ -1,15 +1,19 @@
-Artificial Intelligence (AI) is a branch of computer science that aims to create intelligent machines.
-Machine Learning is a subset of AI that enables systems to learn and improve from experience.
-Deep Learning uses neural networks with multiple layers to process complex patterns in data.
-Natural Language Processing (NLP) allows computers to understand and generate human language.
-Computer Vision enables machines to interpret and make decisions based on visual data.
-Retrieval-Augmented Generation (RAG) combines retrieval systems with generative AI models.
-Vector databases store high-dimensional representations of text for efficient similarity search.
-Embeddings are numerical representations of text that capture semantic meaning.
-LangChain is a framework for building applications powered by language models.
-FastAPI is a modern web framework for building APIs with Python.
-OpenAI develops advanced AI models including GPT-4 and other language models.
-FAISS is a library for efficient similarity search and clustering of dense vectors.
-Transformers are neural network architectures that revolutionized NLP tasks.
-Prompt engineering is the art of designing effective inputs for AI models.
-Semantic search finds information based on meaning rather than exact keyword matches.
+Business Highlights for the Second Quarter 2025, plus updates since June 30, 2025.
+
+Successfully launched five Electron missions across the quarter, including two launches two days apart from the same launch site – a new record from Rocket Lab Launch Complex 1. Another successful launch this week brings Rocket Lab’s total Electron launch count to 69.
+New Electron launch contracts with international space agencies, reflecting the strength of Rocket Lab’s global reputation as a trusted launch provider for both the U.S. and its allies.
+Confirmed Rocket Lab’s Launch Complex 3 - the launch, test, and landing site for its reusable Neutron rocket – is on track to be completed and officially opened in Q3, 2025.
+The creation of a new Payloads business unit that significantly enhances the Company’s position for future defense satellite contracts with its imminent acquisition of Geost, expected to close shortly for $275 million in a cash-plus equity transaction, including a potential time-based revenue earnout of up to $50 million.
+Moved into production of the Company’s $515 million constellation build of 18 spacecraft for the Space Development Agency’s Tranche 2 Transport Layer, following the Agency’s confirmation that Rocket Lab’s spacecraft design, manufacturing approach, and systems architectures meets its mission requirements.
+Third Quarter 2025 Guidance
+
+For the third quarter of 2025, Rocket Lab expects:
+
+Revenue between $145 million and $155 million.
+GAAP Gross Margins between 35% and 37%.
+Non-GAAP Gross Margins between 39% and 41%.
+GAAP Operating Expenses between $104 million and $109 million.
+Non-GAAP Operating Expenses between $86 million and $91 million.
+Expected Interest Expense (Income), net $1.3 million.
+Adjusted EBITDA loss of $21 million and $23 million.
+Basic Weighted Average Common Shares Outstanding of 528 million, including approximately 46 million of Series A Convertible Participating Preferred Shares.
